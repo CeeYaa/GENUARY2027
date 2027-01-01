@@ -70,3 +70,14 @@ Prompt: No AI could do this
 Play: Draw a line. Later it repeats your move, slightly wrong.
 
 [Open the day](01_FRANKENSTEIN/README.md) · [How it is made](01_FRANKENSTEIN/Manual.md)
+
+## 02 · LUNA1
+
+[![02_LUNA1](02_LUNA1/P102.jpg)](02_LUNA1/README.md)
+
+Prompt: Y2K  
+2 Jan 1959, Baikonur. Luna 1 heads for the Moon, misses it and becomes the first artificial planet.
+
+Play: Aim at the Moon. If you aim well, it steps aside.
+
+[Open the day](02_LUNA1/README.md) · [How it is made](02_LUNA1/Manual.md)
