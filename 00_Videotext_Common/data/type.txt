@@ -1,0 +1,90 @@
+ !"#%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]_abcdefghijklmnopqrstuvwxyz|
+m12 0
+m4 0h2v10h-2zm-4 0m4 12h2v2h-2zm-4 -12m12 0
+m2 0h2v6h-2zm-2 0m6 0h2v6h-2zm-6 0m12 0
+m2 0h2v4h-2zm-2 0m6 0h2v4h-2zm-6 0m0 4h10v2h-10zm0 -4m2 6h2v2h-2zm-2 -6m6 6h2v2h-2zm-6 -6m0 8h10v2h-10zm0 -8m2 10h2v4h-2zm-2 -10m6 10h2v4h-2zm-6 -10m12 0
+m0 0h4v4h-4zm0 0m8 2h2v1h-2zm-8 -2m7 3h3v1h-3zm-7 -3m6 4h3v1h-3zm-6 -4m5 5h3v1h-3zm-5 -5m4 6h3v1h-3zm-4 -6m3 7h3v1h-3zm-3 -7m2 8h3v1h-3zm-2 -8m1 9h3v1h-3zm-1 -9m0 10h3v1h-3zm0 -10m6 10h4v4h-4zm-6 -10m0 11h2v1h-2zm0 -11m12 0
+m2 0h2v1h-2zm-2 0m1 1h4v1h-4zm-1 -1m0 2h6v1h-6zm0 -2m0 3h2v2h-2zm0 -3m4 3h2v2h-2zm-4 -3m0 5h6v1h-6zm0 -5m1 6h4v2h-4zm-1 -6m0 8h6v1h-6zm0 -8m8 8h2v1h-2zm-8 -8m0 9h2v2h-2zm0 -9m4 9h6v1h-6zm-4 -9m5 10h4v2h-4zm-5 -10m0 11h3v1h-3zm0 -11m1 12h9v1h-9zm-1 -12m2 13h4v1h-4zm-2 -13m8 13h2v1h-2zm-8 -13m12 0
+m4 0h2v3h-2zm-4 0m3 3h3v1h-3zm-3 -3m2 4h3v1h-3zm-2 -4m2 5h2v1h-2zm-2 -5m12 0
+m6 0h2v1h-2zm-6 0m5 1h3v1h-3zm-5 -1m4 2h3v1h-3zm-4 -2m3 3h3v1h-3zm-3 -3m2 4h3v1h-3zm-2 -4m2 5h2v4h-2zm-2 -5m2 9h3v1h-3zm-2 -9m3 10h3v1h-3zm-3 -10m4 11h3v1h-3zm-4 -11m5 12h3v1h-3zm-5 -12m6 13h2v1h-2zm-6 -13m12 0
+m2 0h2v1h-2zm-2 0m2 1h3v1h-3zm-2 -1m3 2h3v1h-3zm-3 -2m4 3h3v1h-3zm-4 -3m5 4h3v1h-3zm-5 -4m6 5h2v4h-2zm-6 -5m5 9h3v1h-3zm-5 -9m4 10h3v1h-3zm-4 -10m3 11h3v1h-3zm-3 -11m2 12h3v1h-3zm-2 -12m2 13h2v1h-2zm-2 -13m12 0
+m4 0h2v4h-2zm-4 0m0 2h2v1h-2zm0 -2m8 2h2v1h-2zm-8 -2m0 3h3v1h-3zm0 -3m7 3h3v1h-3zm-7 -3m1 4h8v1h-8zm-1 -4m2 5h6v1h-6zm-2 -5m4 6h2v2h-2zm-4 -6m2 8h6v1h-6zm-2 -8m1 9h8v1h-8zm-1 -9m0 10h3v1h-3zm0 -10m4 10h2v4h-2zm-4 -10m7 10h3v1h-3zm-7 -10m0 11h2v1h-2zm0 -11m8 11h2v1h-2zm-8 -11m12 0
+m4 2h2v4h-2zm-4 -2m0 6h10v2h-10zm0 -6m4 8h2v4h-2zm-4 -8m12 0
+m4 10h2v3h-2zm-4 -10m3 13h3v1h-3zm-3 -13m2 14h3v1h-3zm-2 -14m2 15h2v1h-2zm-2 -15m12 0
+m2 6h6v2h-6zm-2 -6m12 0
+m4 12h2v2h-2zm-4 -12m12 0
+m8 2h2v1h-2zm-8 -2m7 3h3v1h-3zm-7 -3m6 4h3v1h-3zm-6 -4m5 5h3v1h-3zm-5 -5m4 6h3v1h-3zm-4 -6m3 7h3v1h-3zm-3 -7m2 8h3v1h-3zm-2 -8m1 9h3v1h-3zm-1 -9m0 10h3v1h-3zm0 -10m0 11h2v1h-2zm0 -11m12 0
+m4 0h2v1h-2zm-4 0m3 1h4v1h-4zm-3 -1m2 2h6v1h-6zm-2 -2m1 3h3v1h-3zm-1 -3m6 3h3v1h-3zm-6 -3m0 4h3v1h-3zm0 -4m7 4h3v1h-3zm-7 -4m0 5h2v4h-2zm0 -5m8 5h2v4h-2zm-8 -5m0 9h3v1h-3zm0 -9m7 9h3v1h-3zm-7 -9m1 10h3v1h-3zm-1 -10m6 10h3v1h-3zm-6 -10m2 11h6v1h-6zm-2 -11m3 12h4v1h-4zm-3 -12m4 13h2v1h-2zm-4 -13m12 0
+m4 0h2v2h-2zm-4 0m2 2h4v2h-4zm-2 -2m4 4h2v8h-2zm-4 -4m2 12h6v2h-6zm-2 -12m12 0
+m2 0h6v1h-6zm-2 0m1 1h8v1h-8zm-1 -1m0 2h3v1h-3zm0 -2m7 2h3v1h-3zm-7 -2m0 3h2v1h-2zm0 -3m8 3h2v2h-2zm-8 -3m7 5h3v1h-3zm-7 -5m4 6h5v1h-5zm-4 -6m3 7h5v1h-5zm-3 -7m2 8h3v1h-3zm-2 -8m1 9h3v1h-3zm-1 -9m0 10h3v1h-3zm0 -10m0 11h2v1h-2zm0 -11m0 12h10v2h-10zm0 -12m12 0
+m0 0h10v2h-10zm0 0m8 2h2v1h-2zm-8 -2m7 3h3v1h-3zm-7 -3m6 4h3v1h-3zm-6 -4m6 5h2v1h-2zm-6 -5m4 6h4v1h-4zm-4 -6m4 7h5v1h-5zm-4 -7m7 8h3v1h-3zm-7 -8m8 9h2v2h-2zm-8 -9m0 10h2v1h-2zm0 -10m0 11h3v1h-3zm0 -11m7 11h3v1h-3zm-7 -11m1 12h8v1h-8zm-1 -12m2 13h6v1h-6zm-2 -13m12 0
+m6 0h2v2h-2zm-6 0m4 2h4v1h-4zm-4 -2m3 3h5v1h-5zm-3 -3m2 4h3v1h-3zm-2 -4m6 4h2v4h-2zm-6 -4m1 5h3v1h-3zm-1 -5m0 6h3v1h-3zm0 -6m0 7h2v1h-2zm0 -7m0 8h10v2h-10zm0 -8m6 10h2v4h-2zm-6 -10m12 0
+m0 0h10v2h-10zm0 0m0 2h2v2h-2zm0 -2m0 4h8v1h-8zm0 -4m0 5h9v1h-9zm0 -5m7 6h3v1h-3zm-7 -6m8 7h2v4h-2zm-8 -7m0 10h2v1h-2zm0 -10m0 11h3v1h-3zm0 -11m7 11h3v1h-3zm-7 -11m1 12h8v1h-8zm-1 -12m2 13h6v1h-6zm-2 -13m12 0
+m4 0h4v1h-4zm-4 0m3 1h5v1h-5zm-3 -1m2 2h3v1h-3zm-2 -2m1 3h3v1h-3zm-1 -3m0 4h3v1h-3zm0 -4m0 5h2v1h-2zm0 -5m0 6h8v1h-8zm0 -6m0 7h9v1h-9zm0 -7m0 8h2v3h-2zm0 -8m7 8h3v1h-3zm-7 -8m8 9h2v2h-2zm-8 -9m0 11h3v1h-3zm0 -11m7 11h3v1h-3zm-7 -11m1 12h8v1h-8zm-1 -12m2 13h6v1h-6zm-2 -13m12 0
+m0 0h10v2h-10zm0 0m8 2h2v1h-2zm-8 -2m7 3h3v1h-3zm-7 -3m6 4h3v1h-3zm-6 -4m5 5h3v1h-3zm-5 -5m4 6h3v1h-3zm-4 -6m3 7h3v1h-3zm-3 -7m2 8h3v1h-3zm-2 -8m2 9h2v5h-2zm-2 -9m12 0
+m2 0h6v1h-6zm-2 0m1 1h8v1h-8zm-1 -1m0 2h3v1h-3zm0 -2m7 2h3v1h-3zm-7 -2m0 3h2v2h-2zm0 -3m8 3h2v2h-2zm-8 -3m0 5h3v1h-3zm0 -5m7 5h3v1h-3zm-7 -5m1 6h8v2h-8zm-1 -6m0 8h3v1h-3zm0 -8m7 8h3v1h-3zm-7 -8m0 9h2v2h-2zm0 -9m8 9h2v2h-2zm-8 -9m0 11h3v1h-3zm0 -11m7 11h3v1h-3zm-7 -11m1 12h8v1h-8zm-1 -12m2 13h6v1h-6zm-2 -13m12 0
+m2 0h6v1h-6zm-2 0m1 1h8v1h-8zm-1 -1m0 2h3v1h-3zm0 -2m7 2h3v1h-3zm-7 -2m0 3h2v2h-2zm0 -3m8 3h2v3h-2zm-8 -3m0 5h3v1h-3zm0 -5m1 6h9v1h-9zm-1 -6m2 7h8v1h-8zm-2 -7m8 8h2v1h-2zm-8 -8m7 9h3v1h-3zm-7 -9m6 10h3v1h-3zm-6 -10m5 11h3v1h-3zm-5 -11m2 12h5v1h-5zm-2 -12m2 13h4v1h-4zm-2 -13m12 0
+m4 4h2v2h-2zm-4 -4m4 12h2v2h-2zm-4 -12m12 0
+m4 4h2v2h-2zm-4 -4m4 10h2v3h-2zm-4 -10m3 13h3v1h-3zm-3 -13m2 14h3v1h-3zm-2 -14m2 15h2v1h-2zm-2 -15m12 0
+m6 0h2v1h-2zm-6 0m5 1h3v1h-3zm-5 -1m4 2h3v1h-3zm-4 -2m3 3h3v1h-3zm-3 -3m2 4h3v1h-3zm-2 -4m1 5h3v1h-3zm-1 -5m0 6h3v2h-3zm0 -6m1 8h3v1h-3zm-1 -8m2 9h3v1h-3zm-2 -9m3 10h3v1h-3zm-3 -10m4 11h3v1h-3zm-4 -11m5 12h3v1h-3zm-5 -12m6 13h2v1h-2zm-6 -13m12 0
+m0 4h10v2h-10zm0 -4m0 8h10v2h-10zm0 -8m12 0
+m2 0h2v1h-2zm-2 0m2 1h3v1h-3zm-2 -1m3 2h3v1h-3zm-3 -2m4 3h3v1h-3zm-4 -3m5 4h3v1h-3zm-5 -4m6 5h3v1h-3zm-6 -5m7 6h3v2h-3zm-7 -6m6 8h3v1h-3zm-6 -8m5 9h3v1h-3zm-5 -9m4 10h3v1h-3zm-4 -10m3 11h3v1h-3zm-3 -11m2 12h3v1h-3zm-2 -12m2 13h2v1h-2zm-2 -13m12 0
+m2 0h6v1h-6zm-2 0m1 1h8v1h-8zm-1 -1m0 2h3v1h-3zm0 -2m7 2h3v2h-3zm-7 -2m0 3h2v1h-2zm0 -3m6 4h3v1h-3zm-6 -4m5 5h3v1h-3zm-5 -5m4 6h3v1h-3zm-4 -6m4 7h2v3h-2zm-4 -7m4 12h2v2h-2zm-4 -12m12 0
+m2 0h6v1h-6zm-2 0m1 1h8v1h-8zm-1 -1m0 2h3v1h-3zm0 -2m7 2h3v1h-3zm-7 -2m0 3h2v8h-2zm0 -3m8 3h2v1h-2zm-8 -3m4 4h6v2h-6zm-4 -4m4 6h2v2h-2zm-4 -6m8 6h2v2h-2zm-8 -6m4 8h6v2h-6zm-4 -8m0 11h3v1h-3zm0 -11m1 12h7v1h-7zm-1 -12m2 13h6v1h-6zm-2 -13m12 0
+m4 0h2v1h-2zm-4 0m3 1h4v1h-4zm-3 -1m2 2h6v1h-6zm-2 -2m1 3h3v1h-3zm-1 -3m6 3h3v1h-3zm-6 -3m0 4h3v1h-3zm0 -4m7 4h3v1h-3zm-7 -4m0 5h2v3h-2zm0 -5m8 5h2v3h-2zm-8 -5m0 8h10v2h-10zm0 -8m0 10h2v4h-2zm0 -10m8 10h2v4h-2zm-8 -10m12 0
+m0 0h8v1h-8zm0 0m0 1h9v1h-9zm0 -1m0 2h2v4h-2zm0 -2m7 2h3v1h-3zm-7 -2m8 3h2v2h-2zm-8 -3m7 5h3v1h-3zm-7 -5m0 6h9v2h-9zm0 -6m0 8h2v4h-2zm0 -8m7 8h3v1h-3zm-7 -8m8 9h2v2h-2zm-8 -9m7 11h3v1h-3zm-7 -11m0 12h9v1h-9zm0 -12m0 13h8v1h-8zm0 -13m12 0
+m2 0h6v1h-6zm-2 0m1 1h8v1h-8zm-1 -1m0 2h3v1h-3zm0 -2m7 2h3v1h-3zm-7 -2m0 3h2v8h-2zm0 -3m8 3h2v1h-2zm-8 -3m8 10h2v1h-2zm-8 -10m0 11h3v1h-3zm0 -11m7 11h3v1h-3zm-7 -11m1 12h8v1h-8zm-1 -12m2 13h6v1h-6zm-2 -13m12 0
+m0 0h8v1h-8zm0 0m0 1h9v1h-9zm0 -1m0 2h2v10h-2zm0 -2m7 2h3v1h-3zm-7 -2m8 3h2v8h-2zm-8 -3m7 11h3v1h-3zm-7 -11m0 12h9v1h-9zm0 -12m0 13h8v1h-8zm0 -13m12 0
+m0 0h10v2h-10zm0 0m0 2h2v4h-2zm0 -2m0 6h8v2h-8zm0 -6m0 8h2v4h-2zm0 -8m0 12h10v2h-10zm0 -12m12 0
+m0 0h10v2h-10zm0 0m0 2h2v4h-2zm0 -2m0 6h8v2h-8zm0 -6m0 8h2v6h-2zm0 -8m12 0
+m2 0h6v1h-6zm-2 0m1 1h8v1h-8zm-1 -1m0 2h3v1h-3zm0 -2m7 2h3v1h-3zm-7 -2m0 3h2v8h-2zm0 -3m8 3h2v1h-2zm-8 -3m6 8h4v2h-4zm-6 -8m8 10h2v2h-2zm-8 -10m0 11h3v1h-3zm0 -11m1 12h9v1h-9zm-1 -12m2 13h8v1h-8zm-2 -13m12 0
+m0 0h2v6h-2zm0 0m8 0h2v6h-2zm-8 0m0 6h10v2h-10zm0 -6m0 8h2v6h-2zm0 -8m8 8h2v6h-2zm-8 -8m12 0
+m2 0h6v2h-6zm-2 0m4 2h2v10h-2zm-4 -2m2 12h6v2h-6zm-2 -12m12 0
+m8 0h2v11h-2zm-8 0m0 10h2v1h-2zm0 -10m0 11h3v1h-3zm0 -11m7 11h3v1h-3zm-7 -11m1 12h8v1h-8zm-1 -12m2 13h6v1h-6zm-2 -13m12 0
+m0 0h2v6h-2zm0 0m8 0h2v1h-2zm-8 0m7 1h3v1h-3zm-7 -1m6 2h3v1h-3zm-6 -2m5 3h3v1h-3zm-5 -3m4 4h3v1h-3zm-4 -4m3 5h3v1h-3zm-3 -5m0 6h5v2h-5zm0 -6m0 8h2v6h-2zm0 -8m3 8h3v1h-3zm-3 -8m4 9h3v1h-3zm-4 -9m5 10h3v1h-3zm-5 -10m6 11h3v1h-3zm-6 -11m7 12h3v1h-3zm-7 -12m8 13h2v1h-2zm-8 -13m12 0
+m0 0h2v12h-2zm0 0m0 12h10v2h-10zm0 -12m12 0
+m0 0h2v2h-2zm0 0m8 0h2v2h-2zm-8 0m0 2h4v1h-4zm0 -2m6 2h4v1h-4zm-6 -2m0 3h10v1h-10zm0 -3m0 4h2v10h-2zm0 -4m3 4h4v1h-4zm-3 -4m8 4h2v10h-2zm-8 -4m4 5h2v3h-2zm-4 -5m12 0
+m0 0h2v4h-2zm0 0m8 0h2v8h-2zm-8 0m0 4h4v1h-4zm0 -4m0 5h5v1h-5zm0 -5m0 6h2v8h-2zm0 -6m3 6h3v1h-3zm-3 -6m4 7h3v1h-3zm-4 -7m5 8h5v1h-5zm-5 -8m6 9h4v1h-4zm-6 -9m8 10h2v4h-2zm-8 -10m12 0
+m2 0h6v1h-6zm-2 0m1 1h8v1h-8zm-1 -1m0 2h3v1h-3zm0 -2m7 2h3v1h-3zm-7 -2m0 3h2v8h-2zm0 -3m8 3h2v8h-2zm-8 -3m0 11h3v1h-3zm0 -11m7 11h3v1h-3zm-7 -11m1 12h8v1h-8zm-1 -12m2 13h6v1h-6zm-2 -13m12 0
+m0 0h8v1h-8zm0 0m0 1h9v1h-9zm0 -1m0 2h2v4h-2zm0 -2m7 2h3v1h-3zm-7 -2m8 3h2v2h-2zm-8 -3m7 5h3v1h-3zm-7 -5m0 6h9v1h-9zm0 -6m0 7h8v1h-8zm0 -7m0 8h2v6h-2zm0 -8m12 0
+m2 0h6v1h-6zm-2 0m1 1h8v1h-8zm-1 -1m0 2h3v1h-3zm0 -2m7 2h3v1h-3zm-7 -2m0 3h2v8h-2zm0 -3m8 3h2v6h-2zm-8 -3m4 8h2v1h-2zm-4 -8m4 9h6v1h-6zm-4 -9m5 10h4v2h-4zm-5 -10m0 11h3v1h-3zm0 -11m1 12h9v1h-9zm-1 -12m2 13h4v1h-4zm-2 -13m8 13h2v1h-2zm-8 -13m12 0
+m0 0h8v1h-8zm0 0m0 1h9v1h-9zm0 -1m0 2h2v4h-2zm0 -2m7 2h3v1h-3zm-7 -2m8 3h2v2h-2zm-8 -3m7 5h3v1h-3zm-7 -5m0 6h9v1h-9zm0 -6m0 7h8v1h-8zm0 -7m0 8h2v6h-2zm0 -8m4 8h2v1h-2zm-4 -8m4 9h3v1h-3zm-4 -9m5 10h3v1h-3zm-5 -10m6 11h3v1h-3zm-6 -11m7 12h3v1h-3zm-7 -12m8 13h2v1h-2zm-8 -13m12 0
+m2 0h6v1h-6zm-2 0m1 1h8v1h-8zm-1 -1m0 2h3v1h-3zm0 -2m7 2h3v1h-3zm-7 -2m0 3h2v2h-2zm0 -3m8 3h2v1h-2zm-8 -3m0 5h3v1h-3zm0 -5m1 6h7v1h-7zm-1 -6m2 7h7v1h-7zm-2 -7m7 8h3v1h-3zm-7 -8m8 9h2v2h-2zm-8 -9m0 10h2v1h-2zm0 -10m0 11h3v1h-3zm0 -11m7 11h3v1h-3zm-7 -11m1 12h8v1h-8zm-1 -12m2 13h6v1h-6zm-2 -13m12 0
+m0 0h10v2h-10zm0 0m4 2h2v12h-2zm-4 -2m12 0
+m0 0h2v11h-2zm0 0m8 0h2v11h-2zm-8 0m0 11h3v1h-3zm0 -11m7 11h3v1h-3zm-7 -11m1 12h8v1h-8zm-1 -12m2 13h6v1h-6zm-2 -13m12 0
+m0 0h2v5h-2zm0 0m8 0h2v5h-2zm-8 0m0 5h3v1h-3zm0 -5m7 5h3v1h-3zm-7 -5m1 6h3v1h-3zm-1 -6m6 6h3v1h-3zm-6 -6m2 7h2v2h-2zm-2 -7m6 7h2v2h-2zm-6 -7m2 9h6v1h-6zm-2 -9m3 10h4v1h-4zm-3 -10m4 11h2v3h-2zm-4 -11m12 0
+m0 0h2v11h-2zm0 0m8 0h2v11h-2zm-8 0m4 6h2v5h-2zm-4 -6m0 11h10v1h-10zm0 -11m1 12h8v1h-8zm-1 -12m2 13h2v1h-2zm-2 -13m6 13h2v1h-2zm-6 -13m12 0
+m0 0h2v3h-2zm0 0m8 0h2v3h-2zm-8 0m0 3h3v1h-3zm0 -3m7 3h3v1h-3zm-7 -3m1 4h3v1h-3zm-1 -4m6 4h3v1h-3zm-6 -4m2 5h6v1h-6zm-2 -5m3 6h4v2h-4zm-3 -6m2 8h6v1h-6zm-2 -8m1 9h3v1h-3zm-1 -9m6 9h3v1h-3zm-6 -9m0 10h3v1h-3zm0 -10m7 10h3v1h-3zm-7 -10m0 11h2v3h-2zm0 -11m8 11h2v3h-2zm-8 -11m12 0
+m0 0h2v3h-2zm0 0m8 0h2v3h-2zm-8 0m0 3h3v1h-3zm0 -3m7 3h3v1h-3zm-7 -3m1 4h3v1h-3zm-1 -4m6 4h3v1h-3zm-6 -4m2 5h6v1h-6zm-2 -5m3 6h4v1h-4zm-3 -6m4 7h2v7h-2zm-4 -7m12 0
+m0 0h10v2h-10zm0 0m8 2h2v1h-2zm-8 -2m7 3h3v1h-3zm-7 -3m6 4h3v1h-3zm-6 -4m5 5h3v1h-3zm-5 -5m4 6h3v1h-3zm-4 -6m3 7h3v1h-3zm-3 -7m2 8h3v1h-3zm-2 -8m1 9h3v1h-3zm-1 -9m0 10h3v1h-3zm0 -10m0 11h2v1h-2zm0 -11m0 12h10v2h-10zm0 -12m12 0
+m2 0h8v2h-8zm-2 0m2 2h2v10h-2zm-2 -2m2 12h8v2h-8zm-2 -12m12 0
+m0 2h2v1h-2zm0 -2m0 3h3v1h-3zm0 -3m1 4h3v1h-3zm-1 -4m2 5h3v1h-3zm-2 -5m3 6h3v1h-3zm-3 -6m4 7h3v1h-3zm-4 -7m5 8h3v1h-3zm-5 -8m6 9h3v1h-3zm-6 -9m7 10h3v1h-3zm-7 -10m8 11h2v1h-2zm-8 -11m12 0
+m0 0h8v2h-8zm0 0m6 2h2v10h-2zm-6 -2m0 12h8v2h-8zm0 -12m12 0
+m0 12h10v1h-10zm0 -12m0 13h10v1h-10zm0 -13m12 0
+m2 4h6v1h-6zm-2 -4m2 5h7v1h-7zm-2 -5m7 6h3v1h-3zm-7 -6m8 7h2v1h-2zm-8 -7m2 8h8v1h-8zm-2 -8m1 9h9v1h-9zm-1 -9m0 10h3v2h-3zm0 -10m8 10h2v2h-2zm-8 -10m1 12h9v1h-9zm-1 -12m2 13h8v1h-8zm-2 -13m12 0
+m0 0h2v4h-2zm0 0m0 4h8v1h-8zm0 -4m0 5h9v1h-9zm0 -5m0 6h2v6h-2zm0 -6m7 6h3v1h-3zm-7 -6m8 7h2v4h-2zm-8 -7m7 11h3v1h-3zm-7 -11m0 12h9v1h-9zm0 -12m0 13h8v1h-8zm0 -13m12 0
+m2 4h8v1h-8zm-2 -4m1 5h9v1h-9zm-1 -5m0 6h3v1h-3zm0 -6m0 7h2v4h-2zm0 -7m0 11h3v1h-3zm0 -11m1 12h9v1h-9zm-1 -12m2 13h8v1h-8zm-2 -13m12 0
+m8 0h2v4h-2zm-8 0m2 4h8v1h-8zm-2 -4m1 5h9v1h-9zm-1 -5m0 6h3v1h-3zm0 -6m8 6h2v6h-2zm-8 -6m0 7h2v4h-2zm0 -7m0 11h3v1h-3zm0 -11m1 12h9v1h-9zm-1 -12m2 13h8v1h-8zm-2 -13m12 0
+m2 4h6v1h-6zm-2 -4m1 5h8v1h-8zm-1 -5m0 6h3v1h-3zm0 -6m7 6h3v1h-3zm-7 -6m0 7h2v1h-2zm0 -7m8 7h2v1h-2zm-8 -7m0 8h10v2h-10zm0 -8m0 10h2v1h-2zm0 -10m0 11h3v1h-3zm0 -11m1 12h7v1h-7zm-1 -12m2 13h6v1h-6zm-2 -13m12 0
+m6 0h2v1h-2zm-6 0m5 1h3v1h-3zm-5 -1m4 2h3v1h-3zm-4 -2m4 3h2v3h-2zm-4 -3m2 6h6v2h-6zm-2 -6m4 8h2v6h-2zm-4 -8m12 0
+m2 4h8v1h-8zm-2 -4m1 5h9v1h-9zm-1 -5m0 6h3v1h-3zm0 -6m8 6h2v6h-2zm-8 -6m0 7h2v4h-2zm0 -7m0 11h3v1h-3zm0 -11m1 12h9v1h-9zm-1 -12m2 13h8v1h-8zm-2 -13m8 14h2v1h-2zm-8 -14m7 15h3v1h-3zm-7 -15m2 16h7v1h-7zm-2 -16m2 17h6v1h-6zm-2 -17m12 0
+m0 0h2v4h-2zm0 0m0 4h8v1h-8zm0 -4m0 5h9v1h-9zm0 -5m0 6h2v8h-2zm0 -6m7 6h3v1h-3zm-7 -6m8 7h2v7h-2zm-8 -7m12 0
+m4 0h2v2h-2zm-4 0m2 4h4v2h-4zm-2 -4m4 6h2v6h-2zm-4 -6m2 12h6v2h-6zm-2 -12m12 0
+m4 0h2v2h-2zm-4 0m4 4h2v11h-2zm-4 -4m3 15h3v1h-3zm-3 -15m2 16h3v1h-3zm-2 -16m2 17h2v1h-2zm-2 -17m12 0
+m2 0h2v8h-2zm-2 0m8 4h2v1h-2zm-8 -4m7 5h3v1h-3zm-7 -5m6 6h3v1h-3zm-6 -6m5 7h3v1h-3zm-5 -7m2 8h5v2h-5zm-2 -8m2 10h2v4h-2zm-2 -10m5 10h3v1h-3zm-5 -10m6 11h3v1h-3zm-6 -11m7 12h3v1h-3zm-7 -12m8 13h2v1h-2zm-8 -13m12 0
+m2 0h4v2h-4zm-2 0m4 2h2v10h-2zm-4 -2m2 12h6v2h-6zm-2 -12m12 0
+m0 4h4v1h-4zm0 -4m6 4h2v1h-2zm-6 -4m0 5h9v1h-9zm0 -5m0 6h2v8h-2zm0 -6m3 6h7v1h-7zm-3 -6m4 7h2v7h-2zm-4 -7m8 7h2v7h-2zm-8 -7m12 0
+m0 4h8v1h-8zm0 -4m0 5h9v1h-9zm0 -5m0 6h2v8h-2zm0 -6m7 6h3v1h-3zm-7 -6m8 7h2v7h-2zm-8 -7m12 0
+m2 4h6v1h-6zm-2 -4m1 5h8v1h-8zm-1 -5m0 6h3v1h-3zm0 -6m7 6h3v1h-3zm-7 -6m0 7h2v4h-2zm0 -7m8 7h2v4h-2zm-8 -7m0 11h3v1h-3zm0 -11m7 11h3v1h-3zm-7 -11m1 12h8v1h-8zm-1 -12m2 13h6v1h-6zm-2 -13m12 0
+m0 4h8v1h-8zm0 -4m0 5h9v1h-9zm0 -5m0 6h2v6h-2zm0 -6m7 6h3v1h-3zm-7 -6m8 7h2v4h-2zm-8 -7m7 11h3v1h-3zm-7 -11m0 12h9v1h-9zm0 -12m0 13h8v1h-8zm0 -13m0 14h2v4h-2zm0 -14m12 0
+m2 4h8v1h-8zm-2 -4m1 5h9v1h-9zm-1 -5m0 6h3v1h-3zm0 -6m8 6h2v6h-2zm-8 -6m0 7h2v4h-2zm0 -7m0 11h3v1h-3zm0 -11m1 12h9v1h-9zm-1 -12m2 13h8v1h-8zm-2 -13m8 14h2v4h-2zm-8 -14m12 0
+m2 4h2v2h-2zm-2 -4m6 4h4v1h-4zm-6 -4m5 5h5v1h-5zm-5 -5m2 6h5v1h-5zm-2 -6m2 7h4v1h-4zm-2 -7m2 8h2v6h-2zm-2 -8m12 0
+m2 4h8v1h-8zm-2 -4m1 5h9v1h-9zm-1 -5m0 6h3v2h-3zm0 -6m1 8h7v1h-7zm-1 -8m2 9h7v1h-7zm-2 -9m7 10h3v2h-3zm-7 -10m0 12h9v1h-9zm0 -12m0 13h8v1h-8zm0 -13m12 0
+m4 0h2v4h-2zm-4 0m2 4h6v2h-6zm-2 -4m4 6h2v5h-2zm-4 -6m4 11h3v1h-3zm-4 -11m5 12h3v1h-3zm-5 -12m6 13h2v1h-2zm-6 -13m12 0
+m0 4h2v7h-2zm0 -4m8 4h2v8h-2zm-8 -4m0 11h3v1h-3zm0 -11m1 12h9v1h-9zm-1 -12m2 13h8v1h-8zm-2 -13m12 0
+m0 4h2v3h-2zm0 -4m8 4h2v3h-2zm-8 -4m0 7h3v1h-3zm0 -7m7 7h3v1h-3zm-7 -7m1 8h3v1h-3zm-1 -8m6 8h3v1h-3zm-6 -8m2 9h2v2h-2zm-2 -9m6 9h2v2h-2zm-6 -9m2 11h6v1h-6zm-2 -11m3 12h4v1h-4zm-3 -12m4 13h2v1h-2zm-4 -13m12 0
+m0 4h2v7h-2zm0 -4m8 4h2v7h-2zm-8 -4m4 8h2v3h-2zm-4 -8m0 11h10v1h-10zm0 -11m1 12h8v1h-8zm-1 -12m2 13h2v1h-2zm-2 -13m6 13h2v1h-2zm-6 -13m12 0
+m0 4h2v1h-2zm0 -4m8 4h2v1h-2zm-8 -4m0 5h3v1h-3zm0 -5m7 5h3v1h-3zm-7 -5m1 6h3v1h-3zm-1 -6m6 6h3v1h-3zm-6 -6m2 7h6v1h-6zm-2 -7m3 8h4v2h-4zm-3 -8m2 10h6v1h-6zm-2 -10m1 11h3v1h-3zm-1 -11m6 11h3v1h-3zm-6 -11m0 12h3v1h-3zm0 -12m7 12h3v1h-3zm-7 -12m0 13h2v1h-2zm0 -13m8 13h2v1h-2zm-8 -13m12 0
+m0 4h2v7h-2zm0 -4m8 4h2v8h-2zm-8 -4m0 11h3v1h-3zm0 -11m1 12h9v1h-9zm-1 -12m2 13h8v1h-8zm-2 -13m8 14h2v1h-2zm-8 -14m7 15h3v1h-3zm-7 -15m2 16h7v1h-7zm-2 -16m2 17h6v1h-6zm-2 -17m12 0
+m0 4h10v2h-10zm0 -4m6 6h2v1h-2zm-6 -6m5 7h3v1h-3zm-5 -7m4 8h3v1h-3zm-4 -8m3 9h3v1h-3zm-3 -9m2 10h3v1h-3zm-2 -10m2 11h2v1h-2zm-2 -11m0 12h10v2h-10zm0 -12m12 0
+m4 0h2v1h-2zm-4 0m4 1h2v1h-2zm-4 -1m4 2h2v1h-2zm-4 -2m4 3h2v1h-2zm-4 -3m4 4h2v1h-2zm-4 -4m4 5h2v1h-2zm-4 -5m4 6h2v1h-2zm-4 -6m4 7h2v1h-2zm-4 -7m4 8h2v1h-2zm-4 -8m4 9h2v1h-2zm-4 -9m4 10h2v1h-2zm-4 -10m4 11h2v1h-2zm-4 -11m4 12h2v1h-2zm-4 -12m4 13h2v1h-2zm-4 -13m4 14h2v1h-2zm-4 -14m4 15h2v1h-2zm-4 -15m4 16h2v1h-2zm-4 -16m4 17h2v1h-2zm-4 -17m12 0

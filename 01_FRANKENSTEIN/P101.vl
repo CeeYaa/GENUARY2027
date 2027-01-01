@@ -1,0 +1,198 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Document xmlns:p="property" xmlns:r="reflection" Id="RoRwvOhrrceTpvK5Jh4qZG" LanguageVersion="2026.8.2-cli-0059-g3ce8478fe6" Version="0.128">
+  <Patch Id="T8BqzrlavrmwJN3RUrZIAi">
+    <Canvas Id="Nj7WmvXr84kGtQFiKKoOdf" DefaultCategory="Main" CanvasType="FullCategory" />
+    <Node Name="Application" Bounds="100,100" Id="QkM81EJas9rshuabSarQFC">
+      <p:NodeReference>
+        <Choice Kind="ContainerDefinition" Name="Process" />
+        <CategoryReference Kind="Category" Name="Primitive" />
+      </p:NodeReference>
+      <Patch Id="SgrhKwvWZdJJsGvadXCxUR">
+        <Canvas Id="SgRH64RR0CJdeD91Z77Tur" CanvasType="Group">
+          <Pad Id="EkHgkMZRI0EtMGzWJA4L1R" ScriptIdentifier="comment renderer" Bounds="20,16,1100,95" ShowValueBox="true" isIOBox="true" Value="01 · No AI could do this · 1 Jan 1818, London: Frankenstein is published&#xD;&#xA;Page 101. Open Frankenstein to see how it is made.">
+            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="TypeFlag" Name="String" />
+            </p:TypeAnnotation>
+            <p:ValueBoxSettings>
+              <p:fontsize p:Type="Int32">9</p:fontsize>
+              <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
+            </p:ValueBoxSettings>
+          </Pad>
+          <Pad Id="ASvWuXjbjOIx0vqr35T45L" ScriptIdentifier="comment solo" Bounds="20,201,300,50" ShowValueBox="true" isIOBox="true" Value="Mouse and keyboard. Leave it alone and the day plays itself.">
+            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="TypeFlag" Name="String" />
+            </p:TypeAnnotation>
+            <p:ValueBoxSettings>
+              <p:fontsize p:Type="Int32">9</p:fontsize>
+              <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
+            </p:ValueBoxSettings>
+          </Pad>
+          <Pad Id="FFE5ZadsjGBukCJUnXyhG5" ScriptIdentifier="comment day" Bounds="20,357,300,50" ShowValueBox="true" isIOBox="true" Value="Everything you see is made in Frankenstein. 25 steps per second.">
+            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="TypeFlag" Name="String" />
+            </p:TypeAnnotation>
+            <p:ValueBoxSettings>
+              <p:fontsize p:Type="Int32">9</p:fontsize>
+              <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
+            </p:ValueBoxSettings>
+          </Pad>
+          <Pad Id="VpwK5yZGEImt3fLvwHiLel" ScriptIdentifier="comment speaker" Bounds="20,501,300,33" ShowValueBox="true" isIOBox="true" Value="The tone of the day.">
+            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="TypeFlag" Name="String" />
+            </p:TypeAnnotation>
+            <p:ValueBoxSettings>
+              <p:fontsize p:Type="Int32">9</p:fontsize>
+              <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
+            </p:ValueBoxSettings>
+          </Pad>
+          <Pad Id="OUgO3yEc7HBWEZab1GDdaH" ScriptIdentifier="comment fit" Bounds="20,635,300,33" ShowValueBox="true" isIOBox="true" Value="The page, as large as the window allows.">
+            <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="TypeFlag" Name="String" />
+            </p:TypeAnnotation>
+            <p:ValueBoxSettings>
+              <p:fontsize p:Type="Int32">9</p:fontsize>
+              <p:stringtype p:Assembly="VL.Core" p:Type="VL.Core.StringType">Comment</p:stringtype>
+            </p:ValueBoxSettings>
+          </Pad>
+          <Overlay Id="C0DW2OKUfJUcSMFYjeNzm3" Name="1 · Hand" Bounds="10,155,706,122">
+            <p:ColorIndex p:Type="Int32">3</p:ColorIndex>
+          </Overlay>
+          <Overlay Id="LQdjPh8352TmlsrXrtqk0r" Name="2 · Day" Bounds="10,311,706,110">
+            <p:ColorIndex p:Type="Int32">7</p:ColorIndex>
+          </Overlay>
+          <Overlay Id="Mkq3tkLUDVYVKGDzOPqTwr" Name="3 · Sound" Bounds="10,455,706,100">
+            <p:ColorIndex p:Type="Int32">9</p:ColorIndex>
+          </Overlay>
+          <Overlay Id="HKnmU66ua3HjrDBJdAoYbX" Name="4 · Window" Bounds="10,589,706,160">
+            <p:ColorIndex p:Type="Int32">5</p:ColorIndex>
+          </Overlay>
+          <Node Bounds="400,699,84,19" Id="LLw7LtJH8zegzVrKaDIMgo" ScriptIdentifier="renderer">
+            <p:NodeReference LastCategoryFullName="Graphics.Skia" LastDependency="VL.Skia.vl">
+              <Choice Kind="ProcessNode" Name="Renderer" />
+              <FullNameCategoryReference ID="Graphics.Skia" />
+            </p:NodeReference>
+            <Pin Id="FQY7tcuMtITtjRS5Ih1v0T" Name="Node Context" Kind="InputPin" IsHidden="true" />
+            <Pin Id="Cd5gilgpN7OqxYT58vuMWt" Name="Bounds" Kind="InputPin" DefaultValue="120, 20, 736, 939">
+              <p:TypeAnnotation LastCategoryFullName="System.Windows" LastDependency="VL.Skia.vl">
+                <Choice Kind="TypeFlag" Name="Rectangle" />
+                <FullNameCategoryReference ID="System.Windows" />
+              </p:TypeAnnotation>
+            </Pin>
+            <Pin Id="C1A4UDruo3TJSt9RQfEGaK" Name="Save Bounds" Kind="InputPin" IsHidden="true" />
+            <Pin Id="IP8cIUcETWa3IVsX5Sdadr" Name="Bound to Document" Kind="InputPin" IsHidden="true" />
+            <Pin Id="F1CwOBTzFzGo1oAgWr9OG2" Name="Dialog If Document Changed" Kind="InputPin" IsHidden="true" />
+            <Pin Id="I3gDVnPdPThB3CgcW6kXqm" Name="Always On Top" Kind="InputPin" IsHidden="true" />
+            <Pin Id="NbaXJho48oxEA1hoavNcXA" Name="Extend Into Title Bar" Kind="InputPin" IsHidden="true" />
+            <Pin Id="Frjey5oLNltrqZ8yLtcJxQ" Name="Input" Kind="InputPin" />
+            <Pin Id="T7faLO4M8335WgTNaxRDRz" Name="Title" Kind="InputPin" DefaultValue="Genuary 27 P101" />
+            <Pin Id="AwluxwuUS7GWVLqIqhq1zN" Name="Title Bar Interaction Width" Kind="InputPin" IsHidden="true" />
+            <Pin Id="ShsOcND5ZAxuG8PiqJFqZe" Name="Color" Kind="InputPin" DefaultValue="0, 0, 0, 1">
+              <p:TypeAnnotation LastCategoryFullName="Color" LastDependency="VL.CoreLib.vl">
+                <Choice Kind="TypeFlag" Name="RGBA" />
+              </p:TypeAnnotation>
+            </Pin>
+            <Pin Id="RLGirmdDbtNE3C2uncMS36" Name="Clear" Kind="InputPin" />
+            <Pin Id="L76PaFaNvyyqhyZFHlNjZz" Name="Space" Kind="InputPin" />
+            <Pin Id="TAe4RlBBw9wD3etXmm4i4q" Name="Show Cursor" Kind="InputPin" />
+            <Pin Id="OaqppmVmWgAkj1OTdKJpid" Name="VSync" Kind="InputPin" />
+            <Pin Id="Nd1HXBAqxOXCSprpxheHnM" Name="Commands" Kind="InputPin" IsHidden="true" />
+            <Pin Id="RGDGoXcGjpnpyjt07H6tDx" Name="Enable Keyboard Shortcuts" Kind="InputPin" IsHidden="true" />
+            <Pin Id="GTMg7zSqaVw5V7Vc9cGw1E" Name="Enabled" Kind="InputPin" />
+            <Pin Id="M7w4AddSKj3r2k7KNlxXx2" Name="Form Bounds Notifications" Kind="OutputPin" IsHidden="true" />
+            <Pin Id="V3T2dA9uB2e5Tv0bJveO2s" Name="Form" Kind="OutputPin" />
+            <Pin Id="PRF3L1GKrGONnByU2dkxwm" Name="ClientBounds" Kind="OutputPin" />
+            <Pin Id="IPL7dMw19vmF15uGhA9EfT" Name="Render Time" Kind="OutputPin" />
+          </Node>
+          <Node Bounds="400,227,156,19" Id="MLVMj5TVGZp1px5RFn5OKp" ScriptIdentifier="solo">
+            <p:NodeReference LastCategoryFullName="Main" LastDependency="Solo.vl">
+              <Choice Kind="ProcessAppFlag" Name="Solo" />
+              <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
+            </p:NodeReference>
+            <Pin Id="KV1fIdkMJzQdJnEpNHH8zu" Name="Hand" Kind="OutputPin" />
+            <Pin Id="VSWbsAetB5Wr0MdnC1u7EX" Name="Node Context" Kind="InputPin" IsHidden="true" />
+            <Pin Id="FW90bpLLoSKC2dYFD5IKon" Name="Tick" Kind="OutputPin" />
+            <Pin Id="E1XIfJLvPx7flzevBwpnwH" Name="Fresh" Kind="OutputPin" />
+            <Pin Id="OpS5G7yFGZvgJ4o6y7NYHn" Name="Tall" Kind="OutputPin" />
+            <Pin Id="IROZonUq5Xj45MY9fvnZnK" Name="Heard" Kind="OutputPin" />
+            <Pin Id="JBVrlqOAqJ3pzzG6xruwYC" Name="Context" Kind="OutputPin" />
+          </Node>
+          <Node Bounds="420,325,156,83" Id="O2N6wzysqItn5nL4Jl9aVd" ScriptIdentifier="day">
+            <p:NodeReference LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
+              <Choice Kind="StatefulRegion" Name="Region (Stateful)" Fixed="true" />
+              <FullNameCategoryReference ID="Primitive" />
+              <Choice Kind="ProcessAppFlag" Name="ManageProcess" />
+            </p:NodeReference>
+            <ControlPoint Id="VobaWmApotXYKZFOu8aHyL" Bounds="496,331" Alignment="Top" />
+            <ControlPoint Id="LwGpfIhdR0lOrkmH2di3Yw" Bounds="439,402" Alignment="Bottom" />
+            <ControlPoint Id="ALuxRC0kpWB7x4ZjVlfhFJ" Bounds="556,402" Alignment="Bottom" />
+            <Patch Id="PHnaV1I9sdJmZv3krSKnJ8" ManuallySortedPins="true">
+              <Patch Id="I8585mPDbtiRioVoJGjTWN" Name="Create" ManuallySortedPins="true" />
+              <Node Bounds="440,361,116,19" Id="PJso6Kd8qKrFB9rMg12sT3" ScriptIdentifier="art">
+                <p:NodeReference LastCategoryFullName="Main" LastDependency="01_FRANKENSTEIN.vl">
+                  <Choice Kind="ProcessAppFlag" Name="Frankenstein" />
+                  <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
+                </p:NodeReference>
+                <Pin Id="O6mvSFcfnQOJrCjXpbeJv1" Name="Node Context" Kind="InputPin" IsHidden="true" />
+                <Pin Id="SjnRPEMqU9p4VIhfLpOiGa" Name="Hand" Kind="InputPin" />
+                <Pin Id="SS6k7Gu41Qh5BxfxNMGLBN" Name="Layer" Kind="OutputPin" />
+                <Pin Id="KYGPn1Vjo6Eq8nHFlgDDEL" Name="Tone" Kind="OutputPin" />
+              </Node>
+              <Patch Id="RI9jwYW8M3iCCt9JxJt0a5" Name="Update" />
+              <Patch Id="P5XB0GAXhnqTLspRMDQ6EM" Name="Dispose" />
+            </Patch>
+            <Pin Id="PezSehynTiSXMwmCHL5IuN" Name="Node Context" Kind="InputPin" IsHidden="true" />
+            <Pin Id="Ot7ycuQKbqpIQjUClDEkfM" Name="Enabled" Kind="InputPin" />
+            <Pin Id="PkqV6Fee7gVRGcUo2YQGfS" Name="Lifespan" Kind="InputPin" />
+            <Pin Id="I97FdOnqsL9vG3WhhhNLcW" Name="Reset" Kind="InputPin" />
+          </Node>
+          <Node Bounds="450,505,76,19" Id="I9nIm2HKTH11UIwYKyFqLR" ScriptIdentifier="speaker">
+            <p:NodeReference LastCategoryFullName="Main" LastDependency="Sound.vl">
+              <Choice Kind="ProcessAppFlag" Name="Speaker" />
+              <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
+            </p:NodeReference>
+            <Pin Id="QwbFtro7mnFNFx2HYisYm9" Name="Node Context" Kind="InputPin" IsHidden="true" />
+            <Pin Id="Fek7n2Rg2WzpP1dH4IpYs9" Name="Tone" Kind="InputPin" />
+            <Pin Id="PsDqfiosAYsWQGJUrzGFJv" Name="Play" Kind="InputPin" />
+            <Pin Id="AaK5YsRdaoOkaJ14Ci0dwa" Name="Level Out" Kind="OutputPin" />
+            <Pin Id="QEN2zEucqwFpJtg6kRClq9" Name="Wave" Kind="OutputPin" />
+          </Node>
+          <Node Bounds="440,639,62,19" Id="FpJ8sCoyRhHzn0sAAZbSjY" ScriptIdentifier="fit">
+            <p:NodeReference LastCategoryFullName="Main" LastDependency="Solo.vl">
+              <Choice Kind="ProcessAppFlag" Name="Fit" />
+              <Choice Kind="NodeFlag" Name="Node" Fixed="true" />
+            </p:NodeReference>
+            <Pin Id="MAVlB5lnHlBAhi1QyxfGdc" Name="Node Context" Kind="InputPin" IsHidden="true" />
+            <Pin Id="N61IeHA8fapCBdjIyGd1tt" Name="Context" Kind="InputPin" />
+            <Pin Id="ABIFvfPJ9QcQy6MS9W3L2p" Name="Page" Kind="InputPin" />
+            <Pin Id="HG4TOgRjhtzTCw7JT1xAbD" Name="Tall" Kind="InputPin" />
+            <Pin Id="JROeZV2GsX38UOHbVn8cQS" Name="Layer" Kind="OutputPin" />
+          </Node>
+        </Canvas>
+        <Patch Id="QUmIrHl1GGKVj6xJh4ThG9" Name="Create" />
+        <Patch Id="VRs9iO6iaKFlkadA6FQXKy" Name="Update" />
+        <ProcessDefinition Id="MnB04ERfzguH0ZMqVHOY8E">
+          <Fragment Id="A0ouEK2ENmWmymvlabk6cD" Patch="QUmIrHl1GGKVj6xJh4ThG9" Enabled="true" />
+          <Fragment Id="BpVYRCMaRamcAAW02Ov3ZS" Patch="VRs9iO6iaKFlkadA6FQXKy" Enabled="true" />
+        </ProcessDefinition>
+        <Link Id="S5MSFE7MPOTvROjTFbwB6Z" Ids="KV1fIdkMJzQdJnEpNHH8zu,VobaWmApotXYKZFOu8aHyL" />
+        <Link Id="LI1l0FsQfwJOWOtccn4qjM" Ids="VobaWmApotXYKZFOu8aHyL,SjnRPEMqU9p4VIhfLpOiGa" />
+        <Link Id="QPnL78iEATZmevVFZFFPGX" Ids="SS6k7Gu41Qh5BxfxNMGLBN,LwGpfIhdR0lOrkmH2di3Yw" />
+        <Link Id="T9VfuEe7EuEdCC3qhc6eAb" Ids="KYGPn1Vjo6Eq8nHFlgDDEL,ALuxRC0kpWB7x4ZjVlfhFJ" />
+        <Link Id="SspBNKWXgj4BQ4ddKeWAy1" Ids="FW90bpLLoSKC2dYFD5IKon,Ot7ycuQKbqpIQjUClDEkfM" />
+        <Link Id="DHaJgp0skBlRjK4toNrwg6" Ids="E1XIfJLvPx7flzevBwpnwH,I97FdOnqsL9vG3WhhhNLcW" />
+        <Link Id="AoBmKmJc4HNxAEUGglMJVu" Ids="ALuxRC0kpWB7x4ZjVlfhFJ,Fek7n2Rg2WzpP1dH4IpYs9" />
+        <Link Id="Rf06cGRrDUgKS5z0Q9UrEH" Ids="IROZonUq5Xj45MY9fvnZnK,PsDqfiosAYsWQGJUrzGFJv" />
+        <Link Id="NpwFFPI4LGGYtDpMWmmsbF" Ids="JBVrlqOAqJ3pzzG6xruwYC,N61IeHA8fapCBdjIyGd1tt" />
+        <Link Id="Pbnjw9z47RWGfIZZatsCba" Ids="LwGpfIhdR0lOrkmH2di3Yw,ABIFvfPJ9QcQy6MS9W3L2p" />
+        <Link Id="FHYGGMfx3iZErEEXwzeMZZ" Ids="OpS5G7yFGZvgJ4o6y7NYHn,HG4TOgRjhtzTCw7JT1xAbD" />
+        <Link Id="Lbql6SutLviC3zWWVD6hIh" Ids="JROeZV2GsX38UOHbVn8cQS,Frjey5oLNltrqZ8yLtcJxQ" />
+      </Patch>
+    </Node>
+  </Patch>
+  <NugetDependency Id="MjF3kCjp39PlciWJGx7tA7" Location="VL.CoreLib" />
+  <NugetDependency Id="FomhWzU1LejBeMr0UcxKIr" Location="VL.Skia" />
+  <DocumentDependency Id="Dg0MI739mcrQj6bBN5ep4X" Location="../00_Videotext_Common/Teletext.vl" />
+  <DocumentDependency Id="UF3SR3dFHoVJvz75LbtXZ4" Location="../00_Videotext_Common/Sound.vl" />
+  <DocumentDependency Id="F0OgNEEWOo1nLePeaunmt4" Location="../00_Videotext_Common/Solo.vl" />
+  <DocumentDependency Id="B83sEb1vqTe1Hq3rtHlt63" Location="./01_FRANKENSTEIN.vl" />
+</Document>
